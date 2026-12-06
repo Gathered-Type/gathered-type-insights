@@ -1,0 +1,38 @@
+{
+  "organization": "Gathered Type",
+  "initials": "GT",
+  "ebookSource": "eBook library",
+  "ebookSourceShort": "eBook library",
+  "website": "",
+  "logo": "/branding/gathered-type.svg",
+  "sources": {
+    "app": "reader_app",
+    "shop": "book_shop",
+    "library": "library_downloads",
+    "landing": "landing_downloads"
+  },
+  "env": {
+    "appUrl": "READER_APP_API_URL",
+    "appToken": "READER_APP_INSIGHTS_TOKEN",
+    "appEdge": "READER_APP_EDGE_TOKEN",
+    "shopUrl": "SHOP_URL",
+    "shopKey": "SHOP_INSIGHTS_KEY",
+    "libraryUrl": "LIBRARY_DOWNLOADS_URL",
+    "libraryToken": "LIBRARY_DOWNLOADS_TOKEN"
+  },
+  "edgeHeader": "x-gathered-type-insights",
+  "backupPrefix": "gathered-type-insights",
+  "landingExportPath": "/_gathered-type/analytics/ebook-downloads",
+  "brands": [],
+  "scheduleOnByDefault": false,
+  "declareIcons": true,
+  "timeZone": "UTC",
+  "currency": "USD",
+  "weekStartsOn": 1,
+  "proseList": "conjunction",
+  "setup": {
+    "library": "The read-only daily eBook download request export.",
+    "landing": "Collects daily eBook downloads from book landing pages through the marketing companion’s read-only export."
+  },
+  "groupRangeDays": true
+}

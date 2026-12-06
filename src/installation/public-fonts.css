@@ -1,0 +1,6 @@
+/* Applied only when the public font module is the active one. */
+:root {
+  --font-geist-sans: Geist;
+  --font-khmer: "Noto Sans Khmer", "Khmer Sangam MN";
+  --font-geist-mono: ui-monospace, monospace;
+}

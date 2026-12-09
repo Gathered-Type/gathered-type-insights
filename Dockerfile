@@ -1,4 +1,4 @@
-FROM node:24-alpine AS base
+FROM node:26-alpine AS base
 RUN corepack enable
 
 FROM base AS deps
@@ -17,7 +17,7 @@ ARG INSIGHTS_REPORT_TIME_ZONE=UTC
 # entry point survived context filtering but the pack and its marker did not.
 RUN node scripts/select-installation.mjs && INSIGHTS_UI_LOCALE="$INSIGHTS_UI_LOCALE" pnpm build
 
-FROM node:24-alpine AS run
+FROM node:26-alpine AS run
 # pg_dump must be the same major as the server, or newer. Alpine 3.25 (node:24-alpine)
 # packages postgresql19-client, which matches the postgres:19-alpine server.
 ARG PG_CLIENT_VERSION=19

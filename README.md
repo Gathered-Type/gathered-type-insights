@@ -4,6 +4,33 @@ A self-hosted dashboard for Christian translation and publishing ministries. Tra
 
 [Choose a dashboard language](locales/README.md) or [customize your branding](#use-your-own-branding).
 
+## Launch Insights with your AI agent
+
+Start with a private dashboard. Connect one data source when you’re ready. Choose a domain and the first administrator’s email. You can leave scheduled data collection off.
+
+You own the hosting account and pay the provider directly. Copy this prompt into an AI coding agent that can run commands.
+
+```text
+Help me launch Insights from
+https://github.com/Gathered-Type/gathered-type-insights
+Read AGENTS.md and setup/README.md. Ask about my domain, budget and region.
+Compare my existing hosting, if any, with a low-cost server. Estimate the
+monthly bill including backups and email. Use Coolify or Docker in my account.
+Ask before spending money, changing DNS or making the site public.
+Keep secrets out of chat. Start with an empty dashboard. Help me connect one
+source only after I choose it.
+Check sign-in, storage and backups. Show me how to restart and update it.
+```
+
+**Prefer to do it yourself?** [Set up Coolify](setup/README.md#recommended-for-a-dashboard), [use Docker with automatic HTTPS](setup/README.md#alternative-for-one-vps-without-a-dashboard) or [try it locally](setup/README.md#optional-local-trial) before renting a server.
+
+<details>
+<summary>Instructions for AI agents</summary>
+
+Read [AGENTS.md](AGENTS.md) and the [setup guide](setup/README.md) first. Preserve existing installations. For a new server, prepare private settings with `node setup/host.mjs YOUR_HOSTNAME --json`. After the owner fills in missing values, add `--check` to validate them. For a local trial only, use `node setup.mjs check --json`, then `node setup.mjs start --json`. Verify a running trial with `node setup.mjs verify --json`. Keep credentials in private settings.
+
+</details>
+
 ## Upgrade an existing installation
 
 **If you already collect eBook library data, set `INSIGHTS_LIBRARY_SOURCE_ID` before upgrading.**
@@ -19,12 +46,6 @@ recognizes. Set the library ID to the one shown for your installation to restore
 
 If any existing book feed declares a reporting zone other than UTC, set
 `INSIGHTS_REPORT_TIME_ZONE` before rebuilding. See [book and publishing sources](#book-and-publishing-sources).
-
-## Set up with an AI coding agent
-
-Clone `https://github.com/Gathered-Type/gathered-type-insights.git` and open the checkout in your coding agent and paste this prompt.
-
-> Set up Insights locally for our ministry. Read AGENTS.md and follow the local instructions below. Ask for our display name and first administrator email. Use an unused local database and a loopback web port. Generate a fresh authentication secret locally and let me enter my administrator password privately. Leave the collectors off and the dashboard empty. Verify database health, the sign-in page and the login redirect for a protected page. Give me the URL, the file containing local settings, the checks you ran, and the command to stop the services. Keep secrets out of chat and Git.
 
 ## Run it locally
 

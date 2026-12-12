@@ -16,3 +16,6 @@ src/installation/active-*.ts
 src/app/favicon.ico
 src/app/icon.svg
 src/app/apple-icon.png
+
+# Private local trial state and logs
+/.gt-local/

@@ -51,3 +51,6 @@ next-env.d.ts
 
 # Python release tooling
 __pycache__/
+
+# Private local trial state and logs
+/.gt-local/
